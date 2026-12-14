@@ -34,6 +34,9 @@ yarn-error.log*
 # vercel
 .vercel
 
+# local agent state
+.omo/
+
 # rust build artifacts
 /wasm/intro-compute/target/
 
